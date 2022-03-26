@@ -1,1 +1,10 @@
-Welcome to the Course-Portal for the Software engineering Bootcamp!
+# Welcome to the SWE Bootcamp Course Portal!
+
+## Slides
+[Session 1](https://docs.google.com/presentation/d/1JOBGVDtptoGu-wMGGItGWpiFo7N5e-WRticXiCAonGc/edit?usp=sharing)
+
+## Worksheets (aka teamwork)
+[Worksheet 1](https://docs.google.com/document/d/1dExYPt08Xverw7PZkicfQW5H37XQ69UiXMHoycyGV2s/edit?usp=sharing)
+
+## Projects
+Project 1
