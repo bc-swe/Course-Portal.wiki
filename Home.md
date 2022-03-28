@@ -10,6 +10,5 @@
 
 ## Projects
 Project 1: 
-* Find the instructions on the project repo.
+* Find the instructions on the [project repo](https://github.com/bc-swe/personal-website).
 * Submit a screenshot of your webpage using [this form](https://forms.gle/XrRhUkpZ5NGqe7ng9).
-* [Link to the project repo](https://github.com/bc-swe/personal-website)
