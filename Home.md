@@ -12,3 +12,6 @@
 Project 1 (due 12 PM on April 2): 
 * Find the instructions on the [project repo](https://github.com/bc-swe/personal-website).
 * Submit a screenshot of your webpage using [this form](https://forms.gle/XrRhUkpZ5NGqe7ng9).
+
+## Further Reading 
+* [Introduction to DOM (Document Object Model)](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction)
