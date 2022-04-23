@@ -34,7 +34,7 @@ You can build whatever you like.
 
 **Requirements:** HTML, Bootstrap (or CSS), JavaScript, Flask web framework, database (e.g. SQLite, MySQL, PostgreSQL, etc)
 
-## Further Reading 
+## Resources
 * [Introduction to DOM (Document Object Model)](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction)
 * W3 schools- [HTML](https://www.w3schools.com/html/default.asp), [CSS](https://www.w3schools.com/css/default.asp) and [JS](https://www.w3schools.com/js/default.asp)
 * [Bootstrap](https://getbootstrap.com/docs/5.0/getting-started/introduction/)
