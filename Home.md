@@ -36,3 +36,9 @@ You can build whatever you like.
 
 ## Further Reading 
 * [Introduction to DOM (Document Object Model)](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction)
+* W3 schools- [HTML](https://www.w3schools.com/html/default.asp), [CSS](https://www.w3schools.com/css/default.asp) and [JS](https://www.w3schools.com/js/default.asp)
+* [Bootstrap](https://getbootstrap.com/docs/5.0/getting-started/introduction/)
+* [MDN Javascript resource](https://developer.mozilla.org/en-US/docs/Learn/JavaScript)
+* [The Complete Web Developer in 2022](https://www.udemy.com/course/the-complete-web-developer-zero-to-mastery/)
+* [Flask Documentation](https://flask.palletsprojects.com/en/2.1.x/)
+* [Databases](https://www.oracle.com/database/what-is-database/)
