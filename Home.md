@@ -18,5 +18,9 @@ Project 2 (due 12 PM on April 9)
 
 ## Final Project
 
+Option 1: Front-end project
+
+Option 2: Full-stack project
+
 ## Further Reading 
 * [Introduction to DOM (Document Object Model)](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction)
