@@ -18,9 +18,21 @@ Project 2 (due 12 PM on April 9)
 
 ## Final Project
 
-Option 1: Front-end project
+### Option 1: Front-end app project
 
-Option 2: Full-stack project
+You can build whatever you like. 
+
+**Some ideas**: calculator (*/-+), photo gallery, personal website.
+
+**Requirements**: HTML, Bootstrap (or CSS), JavaScript.
+
+### Option 2: Full-stack app project
+
+You can build whatever you like.
+
+**Some ideas**: chat application, food/grocery delivery application.
+
+**Requirements:** HTML, Bootstrap (or CSS), JavaScript, Flask web framework, database (e.g. SQLite, MySQL, PostgreSQL, etc)
 
 ## Further Reading 
 * [Introduction to DOM (Document Object Model)](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction)
